@@ -1,0 +1,36 @@
+Job Title: Junior AI Engineer Intern
+Company: ABC Tech Solutions
+Location: Lahore, Pakistan
+Source: LinkedIn
+
+About the Role:
+We are looking for a motivated Junior AI Engineer Intern to join our growing team.
+You will work on real-world machine learning projects and gain hands-on experience.
+
+Required Skills:
+- Python programming (strong)
+- Machine Learning fundamentals
+- Data preprocessing and cleaning
+- Pandas and NumPy libraries
+- Jupyter Notebook
+- Git and GitHub for version control
+- Basic SQL knowledge
+- Problem solving skills
+- Communication skills
+
+Preferred Skills:
+- Deep learning basics
+- Flask or Streamlit for deployment
+- API integration
+- OOP concepts
+
+Responsibilities:
+- Assist in building and testing ML models
+- Write clean and documented Python code
+- Perform data preprocessing tasks
+- Collaborate using GitHub
+- Attend weekly team meetings and communicate progress
+
+Duration: 3 months internship
+Stipend: PKR 15,000/month
+Apply: careers@abctech.com

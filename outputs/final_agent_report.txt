@@ -1,0 +1,351 @@
+CAREERPREP JOB-HUNTING AGENT - FINAL REPORT
+==================================================
+Generated: 2026-04-28 13:30:48
+Agent Version: 1.0 | Course: Agentic AI
+
+SUMMARY:
+  Job files analyzed: 2
+  Match score: 69.2%
+  Resume quality: 95/100
+  Skills matched: 18/26
+  Skills to improve: 8
+
+==================================================
+
+JOB ANALYSIS REPORT
+========================================
+Generated: 2026-04-28 13:30
+
+Job files analyzed: job_poster_01.txt, job_poster_02.txt
+
+Skills and Keywords Found in Job Postings:
+----------------------------------------
+   1. python
+   2. machine learning
+   3. data preprocessing
+   4. github
+   5. git
+   6. api
+   7. prompt engineering
+   8. sql
+   9. communication
+  10. problem solving
+  11. oop
+  12. database
+  13. jupyter
+  14. pandas
+  15. numpy
+  16. deep learning
+  17. html
+  18. css
+  19. flask
+  20. streamlit
+  21. resume
+  22. data science
+  23. object oriented
+  24. version control
+  25. teamwork
+  26. testing
+
+Total skills identified: 26
+
+SKILL GAP REPORT
+========================================
+Generated: 2026-04-28 13:30
+
+Match Score: 69.2%
+
+Status: GOOD - You qualify with some gaps to fill.
+
+Matched Skills:
+-------------------------
+  [YES] python
+  [YES] machine learning
+  [YES] data preprocessing
+  [YES] github
+  [YES] git
+  [YES] sql
+  [YES] communication
+  [YES] problem solving
+  [YES] oop
+  [YES] database
+  [YES] jupyter
+  [YES] pandas
+  [YES] numpy
+  [YES] html
+  [YES] css
+  [YES] resume
+  [YES] data science
+  [YES] teamwork
+
+Missing Skills:
+-------------------------
+  [NO]  api
+  [NO]  prompt engineering
+  [NO]  deep learning
+  [NO]  flask
+  [NO]  streamlit
+  [NO]  object oriented
+  [NO]  version control
+  [NO]  testing
+
+Summary: 18/26 skills matched.
+
+TAILORED RESUME SUGGESTIONS
+========================================
+Generated: 2026-04-28 13:30
+
+Resume Quality Score: 95/100
+------------------------------
+  - Skills found: 19 (30/30 pts)
+  - GitHub profile present (+15 pts)
+  - Project mentions: 3 (15/20 pts)
+  - Communication skill listed (+10 pts)
+  - OOP/design knowledge mentioned (+10 pts)
+  - Certifications/courses listed (+15 pts)
+
+
+Immediate Improvements (Based on Job Requirements):
+----------------------------------------
+  [KEEP]   python - already present, highlight it more.
+  [KEEP]   machine learning - already present, highlight it more.
+  [KEEP]   data preprocessing - already present, highlight it more.
+  [KEEP]   github - already present, highlight it more.
+  [KEEP]   git - already present, highlight it more.
+  [ADD]    api - not found in your resume, add it!
+  [ADD]    prompt engineering - not found in your resume, add it!
+  [KEEP]   sql - already present, highlight it more.
+  [KEEP]   communication - already present, highlight it more.
+  [KEEP]   problem solving - already present, highlight it more.
+  [KEEP]   oop - already present, highlight it more.
+  [KEEP]   database - already present, highlight it more.
+  [KEEP]   jupyter - already present, highlight it more.
+  [KEEP]   pandas - already present, highlight it more.
+  [KEEP]   numpy - already present, highlight it more.
+  [ADD]    deep learning - not found in your resume, add it!
+  [KEEP]   html - already present, highlight it more.
+  [KEEP]   css - already present, highlight it more.
+  [ADD]    flask - not found in your resume, add it!
+  [ADD]    streamlit - not found in your resume, add it!
+  [KEEP]   resume - already present, highlight it more.
+  [KEEP]   data science - already present, highlight it more.
+  [ADD]    object oriented - not found in your resume, add it!
+  [ADD]    version control - not found in your resume, add it!
+  [KEEP]   teamwork - already present, highlight it more.
+  [ADD]    testing - not found in your resume, add it!
+
+
+Suggested Resume Bullet Points to Add:
+----------------------------------------
+  - Developed python-based projects with proper documentation and GitHub commits.
+  - Developed machine learning-based projects with proper documentation and GitHub commits.
+  - Developed data preprocessing-based projects with proper documentation and GitHub commits.
+  - Developed github-based projects with proper documentation and GitHub commits.
+  - Developed git-based projects with proper documentation and GitHub commits.
+  - Developed api-based projects with proper documentation and GitHub commits.
+
+
+General Resume Tips for Students:
+----------------------------------------
+  1. Keep resume to 1 page for fresher/intern applications.
+  2. Add your GitHub profile link at the top.
+  3. Use action verbs: Built, Developed, Implemented, Designed.
+  4. Include a 2-3 line summary at the top of the resume.
+  5. List projects with tools used and what problem was solved.
+  6. Quantify results: 'Improved accuracy by 15%' is better than 'Improved accuracy'.
+  7. Customize resume keywords to match each job description.
+  8. Remove unrelated hobbies unless they show teamwork or leadership.
+
+
+Top Priority Skills to Learn Before Applying:
+----------------------------------------
+  >> api (add to resume after learning)
+  >> prompt engineering (add to resume after learning)
+  >> deep learning (add to resume after learning)
+  >> flask (add to resume after learning)
+  >> streamlit (add to resume after learning)
+
+INTERVIEW QUESTIONS
+========================================
+Generated: 2026-04-28 13:30
+Target Role: Junior AI Engineer Intern
+
+TECHNICAL QUESTIONS (Based on Job Requirements):
+----------------------------------------
+  Q1a. Explain your understanding of python.
+  Q1b. How have you used python in a project or course?
+
+  Q2a. Explain your understanding of machine learning.
+  Q2b. How have you used machine learning in a project or course?
+
+  Q3a. Explain your understanding of data preprocessing.
+  Q3b. How have you used data preprocessing in a project or course?
+
+  Q4a. Explain your understanding of github.
+  Q4b. How have you used github in a project or course?
+
+  Q5a. Explain your understanding of git.
+  Q5b. How have you used git in a project or course?
+
+  Q6a. Explain your understanding of api.
+  Q6b. How have you used api in a project or course?
+
+  Q7a. Explain your understanding of prompt engineering.
+  Q7b. How have you used prompt engineering in a project or course?
+
+  Q8a. Explain your understanding of sql.
+  Q8b. How have you used sql in a project or course?
+
+  Q9a. Explain your understanding of communication.
+  Q9b. How have you used communication in a project or course?
+
+  Q10a. Explain your understanding of problem solving.
+  Q10b. How have you used problem solving in a project or course?
+
+  Q11a. Explain your understanding of oop.
+  Q11b. How have you used oop in a project or course?
+
+  Q12a. Explain your understanding of database.
+  Q12b. How have you used database in a project or course?
+
+  Q13a. Explain your understanding of jupyter.
+  Q13b. How have you used jupyter in a project or course?
+
+  Q14a. Explain your understanding of pandas.
+  Q14b. How have you used pandas in a project or course?
+
+  Q15a. Explain your understanding of numpy.
+  Q15b. How have you used numpy in a project or course?
+
+  Q16a. Explain your understanding of deep learning.
+  Q16b. How have you used deep learning in a project or course?
+
+  Q17a. Explain your understanding of html.
+  Q17b. How have you used html in a project or course?
+
+  Q18a. Explain your understanding of css.
+  Q18b. How have you used css in a project or course?
+
+  Q19a. Explain your understanding of flask.
+  Q19b. How have you used flask in a project or course?
+
+  Q20a. Explain your understanding of streamlit.
+  Q20b. How have you used streamlit in a project or course?
+
+  Q21a. Explain your understanding of resume.
+  Q21b. How have you used resume in a project or course?
+
+  Q22a. Explain your understanding of data science.
+  Q22b. How have you used data science in a project or course?
+
+  Q23a. Explain your understanding of object oriented.
+  Q23b. How have you used object oriented in a project or course?
+
+  Q24a. Explain your understanding of version control.
+  Q24b. How have you used version control in a project or course?
+
+  Q25a. Explain your understanding of teamwork.
+  Q25b. How have you used teamwork in a project or course?
+
+  Q26a. Explain your understanding of testing.
+  Q26b. How have you used testing in a project or course?
+
+HR AND BEHAVIORAL QUESTIONS:
+----------------------------------------
+  1. Tell me about yourself. (Keep it to 2 minutes)
+  2. Why are you interested in this role?
+  3. Where do you see yourself in 3-5 years?
+  4. Describe your best academic or project work.
+  5. What are your top 3 strengths?
+  6. What is one weakness you are working to improve?
+  7. Why should we hire you over other candidates?
+  8. Tell me about a challenge you faced and how you solved it.
+  9. How do you manage your time when working on multiple tasks?
+  10. Are you comfortable working in a team? Give an example.
+
+
+QUESTIONS FROM YOUR KNOWLEDGE BASE:
+----------------------------------------
+  1. How would you explain this in an interview: "INTERVIEW PREPARATION NOTES"?
+  2. How would you explain this in an interview: "Source: Agentic AI Course + Job Fair Slides"?
+  3. How would you explain this in an interview: "- Python is an interpreted, high-level, general-purpose programming language"?
+  4. How would you explain this in an interview: "- Key concepts: variables, loops, functions, classes, file handling"?
+  5. How would you explain this in an interview: "- Python is used heavily in AI, data science, and web development"?
+  6. How would you explain this in an interview: "- Practice: Write clean functions with proper docstrings"?
+  7. How would you explain this in an interview: "- Machine learning is a subset of AI where computers learn from data"?
+  8. How would you explain this in an interview: "- Types: Supervised Learning, Unsupervised Learning, Reinforcement Learning"?
+  9. How would you explain this in an interview: "- Common algorithms: Linear Regression, Decision Trees, Random Forest, KNN"?
+  10. How would you explain this in an interview: "- Data preprocessing is one of the most important steps in ML"?
+  11. How would you explain this in an interview: "- Always split data into training and testing sets (80/20 or 70/30)"?
+  12. How would you explain this in an interview: "- Evaluate models using accuracy, precision, recall, F1-score"?
+
+
+QUICK PREPARATION TIPS:
+----------------------------------------
+  1. Use the STAR method: Situation, Task, Action, Result.
+  2. Prepare 2-3 project explanations in full detail.
+  3. Have your GitHub portfolio ready to show.
+  4. Research the company before the interview.
+  5. Arrive 10 minutes early or log in 5 minutes before online interviews.
+
+PERSONALIZED PREPARATION PLAN
+========================================
+Generated: 2026-04-28 13:30
+Company: ABC Tech Solutions
+Current Match Score: 69.2%
+
+WEEK 1 - IMMEDIATE ACTIONS:
+------------------------------
+  Day 1-2: Update resume with matched skills highlighted.
+  Day 3-4: Clean up GitHub profile and pin top 3 projects.
+  Day 5-7: Practice answers to HR questions out loud.
+
+WEEK 2 - SKILL BUILDING:
+------------------------------
+  Day 1-2: Study and practice api.
+  Day 3-4: Study and practice prompt engineering.
+  Day 5-6: Study and practice deep learning.
+
+WEEK 3 - INTERVIEW PREPARATION:
+------------------------------
+  Day 1-3: Practice technical questions from the question bank.
+  Day 4-5: Do a mock interview with a friend or record yourself.
+  Day 6-7: Review company background and prepare smart questions to ask.
+
+WEEK 4 - FINAL POLISH:
+------------------------------
+  Final resume review and proofread.
+  Prepare outfit and logistics for interview day.
+  Get a good sleep the night before!
+
+CONFIDENCE TIPS:
+------------------------------
+  - You have matched skills - mention ALL of them.
+  - Be honest about gaps but show willingness to learn.
+  - Employers love enthusiasm and a good attitude.
+  - Practice makes perfect - prepare daily!
+
+APPLICATION REMINDERS
+========================================
+Generated: 2026-04-28 13:30
+
+URGENT - ACTION NEEDED NOW:
+-----------------------------------
+[THIS WEEK] [APP-001] Junior AI Engineer Intern at ABC Tech Solutions
+   Status: Interview Scheduled
+   Interview: 2026-05-05
+   Next Action: Revise Python, ML, explain GitHub projects
+   TIP: Prepare Python/ML basics, practice project explanations.
+
+GENERAL REMINDERS:
+-----------------------------------
+[APP-002] Python Developer Intern at DataMinds Pakistan
+   Status: Applied
+   Follow-up Date: 2026-05-04
+   Next Action: Wait for response, follow up if no reply
+   TIP: Follow up politely if no response by follow-up date.
+
+[APP-003] AI Research Intern at TechVenture Labs
+   Status: Not Applied
+   Next Action: Tailor resume and apply ASAP.
+

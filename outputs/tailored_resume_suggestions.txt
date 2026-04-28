@@ -1,0 +1,73 @@
+TAILORED RESUME SUGGESTIONS
+========================================
+Generated: 2026-04-28 13:30
+
+Resume Quality Score: 95/100
+------------------------------
+  - Skills found: 19 (30/30 pts)
+  - GitHub profile present (+15 pts)
+  - Project mentions: 3 (15/20 pts)
+  - Communication skill listed (+10 pts)
+  - OOP/design knowledge mentioned (+10 pts)
+  - Certifications/courses listed (+15 pts)
+
+
+Immediate Improvements (Based on Job Requirements):
+----------------------------------------
+  [KEEP]   python - already present, highlight it more.
+  [KEEP]   machine learning - already present, highlight it more.
+  [KEEP]   data preprocessing - already present, highlight it more.
+  [KEEP]   github - already present, highlight it more.
+  [KEEP]   git - already present, highlight it more.
+  [ADD]    api - not found in your resume, add it!
+  [ADD]    prompt engineering - not found in your resume, add it!
+  [KEEP]   sql - already present, highlight it more.
+  [KEEP]   communication - already present, highlight it more.
+  [KEEP]   problem solving - already present, highlight it more.
+  [KEEP]   oop - already present, highlight it more.
+  [KEEP]   database - already present, highlight it more.
+  [KEEP]   jupyter - already present, highlight it more.
+  [KEEP]   pandas - already present, highlight it more.
+  [KEEP]   numpy - already present, highlight it more.
+  [ADD]    deep learning - not found in your resume, add it!
+  [KEEP]   html - already present, highlight it more.
+  [KEEP]   css - already present, highlight it more.
+  [ADD]    flask - not found in your resume, add it!
+  [ADD]    streamlit - not found in your resume, add it!
+  [KEEP]   resume - already present, highlight it more.
+  [KEEP]   data science - already present, highlight it more.
+  [ADD]    object oriented - not found in your resume, add it!
+  [ADD]    version control - not found in your resume, add it!
+  [KEEP]   teamwork - already present, highlight it more.
+  [ADD]    testing - not found in your resume, add it!
+
+
+Suggested Resume Bullet Points to Add:
+----------------------------------------
+  - Developed python-based projects with proper documentation and GitHub commits.
+  - Developed machine learning-based projects with proper documentation and GitHub commits.
+  - Developed data preprocessing-based projects with proper documentation and GitHub commits.
+  - Developed github-based projects with proper documentation and GitHub commits.
+  - Developed git-based projects with proper documentation and GitHub commits.
+  - Developed api-based projects with proper documentation and GitHub commits.
+
+
+General Resume Tips for Students:
+----------------------------------------
+  1. Keep resume to 1 page for fresher/intern applications.
+  2. Add your GitHub profile link at the top.
+  3. Use action verbs: Built, Developed, Implemented, Designed.
+  4. Include a 2-3 line summary at the top of the resume.
+  5. List projects with tools used and what problem was solved.
+  6. Quantify results: 'Improved accuracy by 15%' is better than 'Improved accuracy'.
+  7. Customize resume keywords to match each job description.
+  8. Remove unrelated hobbies unless they show teamwork or leadership.
+
+
+Top Priority Skills to Learn Before Applying:
+----------------------------------------
+  >> api (add to resume after learning)
+  >> prompt engineering (add to resume after learning)
+  >> deep learning (add to resume after learning)
+  >> flask (add to resume after learning)
+  >> streamlit (add to resume after learning)

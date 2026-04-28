@@ -1,0 +1,5 @@
+application_id,company,role,source,status,applied_date,interview_date,follow_up_date,next_action,notes
+APP-001,ABC Tech Solutions,Junior AI Engineer Intern,LinkedIn,Interview Scheduled,2026-04-28,2026-05-05,2026-05-08,"Revise Python, ML, explain GitHub projects",Resume tailored and submitted
+APP-002,DataMinds Pakistan,Python Developer Intern,Rozee.pk,Applied,2026-04-27,,2026-05-04,"Wait for response, follow up if no reply",Applied via email
+APP-003,TechVenture Labs,AI Research Intern,WhatsApp Poster,Not Applied,,,,Tailor resume for research role and apply ASAP,Deadline: May 10
+APP-004,Iqra,ML Engineer,Linkedin,offered,2022-03-28,2025-05-30,2025-05-30,interview,

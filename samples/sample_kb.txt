@@ -1,0 +1,9 @@
+SAMPLE KNOWLEDGE BASE
+======================
+Python is a popular programming language used in AI and data science.
+Machine learning is teaching computers to learn from data.
+GitHub is used for code version control and collaboration.
+OOP includes classes, objects, inheritance, and encapsulation.
+Data preprocessing includes handling missing values and normalization.
+Use STAR method in interviews: Situation, Task, Action, Result.
+Always research the company before the interview.

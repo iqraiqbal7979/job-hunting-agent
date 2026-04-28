@@ -1,0 +1,9 @@
+SAMPLE RESUME
+=============
+Name: Student Name
+Email: student@email.com
+GitHub: github.com/studentname
+
+Skills: Python, GitHub, OOP, Pandas, NumPy, SQL, problem solving, communication
+Projects: ML project using Python and GitHub. Data analysis with Pandas.
+Courses: Python, Machine Learning basics, Git and GitHub

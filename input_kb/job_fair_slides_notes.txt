@@ -1,0 +1,70 @@
+JOB FAIR SLIDES NOTES
+======================
+Source: Campus Job Fair 2026 Slides
+
+--- SLIDE 1: What Employers Look For ---
+Top skills employers want from fresh graduates:
+- Strong programming foundation (Python, Java, or C++)
+- Problem solving and analytical thinking
+- Communication skills (written and verbal)
+- Ability to learn quickly and adapt
+- Team collaboration and work ethic
+- Knowledge of version control (Git/GitHub)
+- Understanding of databases and SQL
+- Portfolio of real projects on GitHub
+
+--- SLIDE 2: Resume Best Practices ---
+- Use clean, professional formatting
+- Start each bullet with an action verb
+- Include links to GitHub, LinkedIn, and portfolio
+- List relevant coursework only if it adds value
+- Skills section should match the job description keywords
+- Remove outdated or irrelevant information
+- Proofread for grammar and spelling errors
+
+--- SLIDE 3: Technical Interview Preparation ---
+Common technical questions asked:
+- Explain the difference between supervised and unsupervised learning
+- What is overfitting and how do you prevent it?
+- Write a Python function to reverse a string
+- Explain what a REST API is
+- What is the difference between a list and a tuple in Python?
+- Explain Git branching strategy
+- What is the purpose of train-test split in machine learning?
+- Describe a project you built from scratch
+
+--- SLIDE 4: Agentic AI Overview ---
+What is an AI Agent?
+- An AI agent perceives its environment, makes decisions, and takes actions
+- GAME Framework: Goal, Actions, Memory, Environment
+- Agents can be file-driven, tool-using, or LLM-powered
+- Prompt engineering is key to controlling agent behavior
+- Agents help automate repetitive tasks intelligently
+
+Types of AI Agents:
+- Reactive agents: respond to current inputs only
+- Deliberative agents: plan before acting
+- Learning agents: improve from experience
+
+--- SLIDE 5: Internship Application Strategy ---
+Step-by-step approach:
+1. Identify target companies and roles
+2. Customize resume for each job description
+3. Prepare for technical and HR rounds
+4. Apply early - companies fill spots fast
+5. Follow up politely after applying
+6. Prepare 2-3 project explanations in detail
+7. Practice common coding problems (LeetCode, HackerRank)
+8. Research the company culture and recent news
+
+--- SLIDE 6: Prompt Engineering Basics ---
+What is Prompt Engineering?
+- Designing clear, effective instructions for AI models
+- Affects quality and accuracy of AI responses
+- Techniques: zero-shot, few-shot, chain of thought
+- Good prompts are specific, clear, and provide context
+- Prompt engineering is a growing skill demanded by AI companies
+
+Examples of good vs bad prompts:
+Bad: "Tell me about Python"
+Good: "Explain Python list comprehensions with 3 examples suitable for a beginner"

@@ -1,0 +1,89 @@
+INTERVIEW PREPARATION NOTES
+============================
+Source: Agentic AI Course + Job Fair Slides
+
+--- TECHNICAL TOPICS ---
+
+Python Basics:
+- Python is an interpreted, high-level, general-purpose programming language
+- Key concepts: variables, loops, functions, classes, file handling
+- Python is used heavily in AI, data science, and web development
+- Practice: Write clean functions with proper docstrings
+
+Machine Learning:
+- Machine learning is a subset of AI where computers learn from data
+- Types: Supervised Learning, Unsupervised Learning, Reinforcement Learning
+- Common algorithms: Linear Regression, Decision Trees, Random Forest, KNN
+- Data preprocessing is one of the most important steps in ML
+- Always split data into training and testing sets (80/20 or 70/30)
+- Evaluate models using accuracy, precision, recall, F1-score
+
+Data Preprocessing:
+- Handle missing values: drop or fill with mean/median/mode
+- Normalize or standardize numerical features
+- Encode categorical variables using LabelEncoder or OneHotEncoder
+- Feature selection improves model performance
+
+GitHub and Git:
+- Git is a distributed version control system
+- GitHub is a cloud-based platform for hosting Git repositories
+- Key commands: git init, git add, git commit, git push, git pull, git clone
+- Always write meaningful commit messages
+- Use branches for new features and merge via pull requests
+
+OOP Concepts:
+- Object Oriented Programming: Classes, Objects, Inheritance, Polymorphism, Encapsulation
+- A class is a blueprint; an object is an instance of a class
+- Inheritance allows reuse of code from parent classes
+- Encapsulation hides data inside the class
+
+APIs:
+- API stands for Application Programming Interface
+- REST APIs use HTTP methods: GET, POST, PUT, DELETE
+- JSON is the most common data format for APIs
+- Use Python requests library to call APIs
+- Prompt Engineering is the skill of designing good prompts for LLMs
+
+--- HR AND BEHAVIORAL TOPICS ---
+
+Tell Me About Yourself:
+- Mention your degree, skills, and key projects
+- Keep it under 2 minutes
+- End with why you are interested in this specific role
+
+Strengths to Mention:
+- Problem solving, quick learner, attention to detail, team player
+- Always give a specific example to back up a strength
+
+Weaknesses - Honest Approach:
+- Mention a real weakness you are already working on
+- Example: "I used to struggle with public speaking but I am taking steps to improve"
+
+Why This Company:
+- Research the company before the interview
+- Mention specific things about their work or culture that attract you
+
+Project Explanation Tips:
+- Use STAR method: Situation, Task, Action, Result
+- Explain what problem you solved, what tools you used, what you learned
+- Be ready to show your GitHub repository
+
+--- JOB FAIR NOTES ---
+
+Resume Tips:
+- Keep resume to 1 page for students
+- List GitHub profile and LinkedIn profile
+- Highlight projects over coursework
+- Use action verbs: built, developed, designed, implemented
+- Quantify results where possible (e.g., improved accuracy by 10%)
+
+Networking Tips:
+- Prepare a 30-second elevator pitch
+- Ask interviewers about their experience at the company
+- Follow up with a thank-you message after interview
+
+Common Student Mistakes:
+- Not customizing resume for each job
+- No GitHub repository or outdated projects
+- Vague project descriptions without results
+- Arriving late or underprepared for technical questions

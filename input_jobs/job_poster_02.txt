@@ -1,0 +1,35 @@
+Job Title: Python Developer Intern
+Company: DataMinds Pakistan
+Location: Islamabad / Remote
+Source: Rozee.pk
+
+Job Description:
+DataMinds is seeking a Python Developer Intern with interest in data science and automation.
+
+Technical Requirements:
+- Python (intermediate level)
+- OOP (Object Oriented Programming)
+- SQL and database basics
+- HTML and CSS basics
+- GitHub and git usage
+- Pandas, NumPy for data analysis
+- Problem solving ability
+- Communication and teamwork
+
+Good to Have:
+- Flask web framework
+- Streamlit dashboard creation
+- API development and integration
+- Prompt engineering knowledge
+- Resume building skills
+
+Job Responsibilities:
+- Write Python scripts for data automation
+- Build small web tools using Flask or Streamlit
+- Work with SQL databases
+- Version control using GitHub
+- Daily standup and team collaboration
+
+Internship Duration: 2-3 months
+Compensation: Based on performance
+How to Apply: Send resume to jobs@dataminds.pk

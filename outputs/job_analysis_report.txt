@@ -1,0 +1,36 @@
+JOB ANALYSIS REPORT
+========================================
+Generated: 2026-04-28 13:30
+
+Job files analyzed: job_poster_01.txt, job_poster_02.txt
+
+Skills and Keywords Found in Job Postings:
+----------------------------------------
+   1. python
+   2. machine learning
+   3. data preprocessing
+   4. github
+   5. git
+   6. api
+   7. prompt engineering
+   8. sql
+   9. communication
+  10. problem solving
+  11. oop
+  12. database
+  13. jupyter
+  14. pandas
+  15. numpy
+  16. deep learning
+  17. html
+  18. css
+  19. flask
+  20. streamlit
+  21. resume
+  22. data science
+  23. object oriented
+  24. version control
+  25. teamwork
+  26. testing
+
+Total skills identified: 26

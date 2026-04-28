@@ -1,0 +1,62 @@
+STUDENT RESUME
+==============
+Name: Iqra Iqbal
+Email: IqraIqbal7982@gmail.com
+Phone: +92-300-1234567
+LinkedIn: linkedin.com/in/IqraIqbal7982
+GitHub: github.com/IqraIqbal7982
+
+EDUCATION
+---------
+Bachelor of Science in Computer Science
+University of Engineering and Technology, Lahore
+2022 - 2026 (In Progress)
+CGPA: 3.2 / 4.0
+
+TECHNICAL SKILLS
+----------------
+Programming: Python, basic HTML, CSS
+Libraries: Pandas, NumPy, Matplotlib
+Tools: Jupyter Notebook, GitHub, Git, VS Code
+Databases: Basic SQL
+Concepts: OOP, machine learning basics, data preprocessing
+Soft Skills: Problem solving, communication, teamwork
+
+PROJECTS
+--------
+1. Student Grade Predictor (Python + Machine Learning)
+   - Built a grade prediction model using linear regression
+   - Used Pandas for data preprocessing and NumPy for calculations
+   - Visualized results using Matplotlib
+   - Hosted code on GitHub with full README documentation
+
+2. Personal Budget Tracker (Python + Pandas)
+   - Created a CSV-based budget tracker using Python
+   - Implemented OOP design with classes for income and expense
+   - Used Pandas for data analysis and reporting
+
+3. Simple Portfolio Website (HTML + CSS)
+   - Built a personal portfolio page using HTML and CSS
+   - Deployed on GitHub Pages
+
+COURSES AND CERTIFICATIONS
+--------------------------
+- Agentic AI Course (Current - In Progress)
+- Python for Data Science - Coursera
+- Machine Learning Basics - YouTube + Practice Projects
+- Git and GitHub Fundamentals - Online Course
+
+EXPERIENCE
+----------
+No formal work experience yet.
+Completed 3 course-based projects with full documentation.
+Active on GitHub with regular commits.
+
+LANGUAGES
+---------
+Urdu: Native
+English: Intermediate
+
+INTERESTS
+---------
+Artificial Intelligence, Python Development, Data Science, Open Source

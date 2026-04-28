@@ -1,0 +1,122 @@
+INTERVIEW QUESTIONS
+========================================
+Generated: 2026-04-28 13:30
+Target Role: Junior AI Engineer Intern
+
+TECHNICAL QUESTIONS (Based on Job Requirements):
+----------------------------------------
+  Q1a. Explain your understanding of python.
+  Q1b. How have you used python in a project or course?
+
+  Q2a. Explain your understanding of machine learning.
+  Q2b. How have you used machine learning in a project or course?
+
+  Q3a. Explain your understanding of data preprocessing.
+  Q3b. How have you used data preprocessing in a project or course?
+
+  Q4a. Explain your understanding of github.
+  Q4b. How have you used github in a project or course?
+
+  Q5a. Explain your understanding of git.
+  Q5b. How have you used git in a project or course?
+
+  Q6a. Explain your understanding of api.
+  Q6b. How have you used api in a project or course?
+
+  Q7a. Explain your understanding of prompt engineering.
+  Q7b. How have you used prompt engineering in a project or course?
+
+  Q8a. Explain your understanding of sql.
+  Q8b. How have you used sql in a project or course?
+
+  Q9a. Explain your understanding of communication.
+  Q9b. How have you used communication in a project or course?
+
+  Q10a. Explain your understanding of problem solving.
+  Q10b. How have you used problem solving in a project or course?
+
+  Q11a. Explain your understanding of oop.
+  Q11b. How have you used oop in a project or course?
+
+  Q12a. Explain your understanding of database.
+  Q12b. How have you used database in a project or course?
+
+  Q13a. Explain your understanding of jupyter.
+  Q13b. How have you used jupyter in a project or course?
+
+  Q14a. Explain your understanding of pandas.
+  Q14b. How have you used pandas in a project or course?
+
+  Q15a. Explain your understanding of numpy.
+  Q15b. How have you used numpy in a project or course?
+
+  Q16a. Explain your understanding of deep learning.
+  Q16b. How have you used deep learning in a project or course?
+
+  Q17a. Explain your understanding of html.
+  Q17b. How have you used html in a project or course?
+
+  Q18a. Explain your understanding of css.
+  Q18b. How have you used css in a project or course?
+
+  Q19a. Explain your understanding of flask.
+  Q19b. How have you used flask in a project or course?
+
+  Q20a. Explain your understanding of streamlit.
+  Q20b. How have you used streamlit in a project or course?
+
+  Q21a. Explain your understanding of resume.
+  Q21b. How have you used resume in a project or course?
+
+  Q22a. Explain your understanding of data science.
+  Q22b. How have you used data science in a project or course?
+
+  Q23a. Explain your understanding of object oriented.
+  Q23b. How have you used object oriented in a project or course?
+
+  Q24a. Explain your understanding of version control.
+  Q24b. How have you used version control in a project or course?
+
+  Q25a. Explain your understanding of teamwork.
+  Q25b. How have you used teamwork in a project or course?
+
+  Q26a. Explain your understanding of testing.
+  Q26b. How have you used testing in a project or course?
+
+HR AND BEHAVIORAL QUESTIONS:
+----------------------------------------
+  1. Tell me about yourself. (Keep it to 2 minutes)
+  2. Why are you interested in this role?
+  3. Where do you see yourself in 3-5 years?
+  4. Describe your best academic or project work.
+  5. What are your top 3 strengths?
+  6. What is one weakness you are working to improve?
+  7. Why should we hire you over other candidates?
+  8. Tell me about a challenge you faced and how you solved it.
+  9. How do you manage your time when working on multiple tasks?
+  10. Are you comfortable working in a team? Give an example.
+
+
+QUESTIONS FROM YOUR KNOWLEDGE BASE:
+----------------------------------------
+  1. How would you explain this in an interview: "INTERVIEW PREPARATION NOTES"?
+  2. How would you explain this in an interview: "Source: Agentic AI Course + Job Fair Slides"?
+  3. How would you explain this in an interview: "- Python is an interpreted, high-level, general-purpose programming language"?
+  4. How would you explain this in an interview: "- Key concepts: variables, loops, functions, classes, file handling"?
+  5. How would you explain this in an interview: "- Python is used heavily in AI, data science, and web development"?
+  6. How would you explain this in an interview: "- Practice: Write clean functions with proper docstrings"?
+  7. How would you explain this in an interview: "- Machine learning is a subset of AI where computers learn from data"?
+  8. How would you explain this in an interview: "- Types: Supervised Learning, Unsupervised Learning, Reinforcement Learning"?
+  9. How would you explain this in an interview: "- Common algorithms: Linear Regression, Decision Trees, Random Forest, KNN"?
+  10. How would you explain this in an interview: "- Data preprocessing is one of the most important steps in ML"?
+  11. How would you explain this in an interview: "- Always split data into training and testing sets (80/20 or 70/30)"?
+  12. How would you explain this in an interview: "- Evaluate models using accuracy, precision, recall, F1-score"?
+
+
+QUICK PREPARATION TIPS:
+----------------------------------------
+  1. Use the STAR method: Situation, Task, Action, Result.
+  2. Prepare 2-3 project explanations in full detail.
+  3. Have your GitHub portfolio ready to show.
+  4. Research the company before the interview.
+  5. Arrive 10 minutes early or log in 5 minutes before online interviews.

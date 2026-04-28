@@ -1,0 +1,13 @@
+# CareerPrep Job-Hunting Agent - Requirements
+# No external packages needed for basic version (uses Python standard library only)
+# Standard library used: os, csv, datetime
+
+# Optional: Uncomment below if you implement PDF reading (bonus feature)
+# PyPDF2==3.0.1
+# pdfplumber==0.10.3
+
+# Optional: Uncomment below if you implement DOCX reading (bonus feature)
+# python-docx==1.1.0
+
+# Optional: Uncomment below if you implement Streamlit interface (bonus feature)
+# streamlit==1.32.0

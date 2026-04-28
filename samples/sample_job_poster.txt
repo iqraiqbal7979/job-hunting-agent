@@ -1,0 +1,16 @@
+SAMPLE JOB POSTER
+==================
+Job Title: Software Engineer Intern
+Company: Sample Tech Co
+Location: Karachi, Pakistan
+Source: LinkedIn
+
+Required Skills:
+- Python
+- Machine Learning
+- GitHub
+- SQL
+- Problem Solving
+- Communication
+
+Apply at: sample@techco.com

@@ -1,0 +1,24 @@
+APPLICATION REMINDERS
+========================================
+Generated: 2026-04-28 13:30
+
+URGENT - ACTION NEEDED NOW:
+-----------------------------------
+[THIS WEEK] [APP-001] Junior AI Engineer Intern at ABC Tech Solutions
+   Status: Interview Scheduled
+   Interview: 2026-05-05
+   Next Action: Revise Python, ML, explain GitHub projects
+   TIP: Prepare Python/ML basics, practice project explanations.
+
+GENERAL REMINDERS:
+-----------------------------------
+[APP-002] Python Developer Intern at DataMinds Pakistan
+   Status: Applied
+   Follow-up Date: 2026-05-04
+   Next Action: Wait for response, follow up if no reply
+   TIP: Follow up politely if no response by follow-up date.
+
+[APP-003] AI Research Intern at TechVenture Labs
+   Status: Not Applied
+   Next Action: Tailor resume and apply ASAP.
+

@@ -1,0 +1,41 @@
+SKILL GAP REPORT
+========================================
+Generated: 2026-04-28 13:30
+
+Match Score: 69.2%
+
+Status: GOOD - You qualify with some gaps to fill.
+
+Matched Skills:
+-------------------------
+  [YES] python
+  [YES] machine learning
+  [YES] data preprocessing
+  [YES] github
+  [YES] git
+  [YES] sql
+  [YES] communication
+  [YES] problem solving
+  [YES] oop
+  [YES] database
+  [YES] jupyter
+  [YES] pandas
+  [YES] numpy
+  [YES] html
+  [YES] css
+  [YES] resume
+  [YES] data science
+  [YES] teamwork
+
+Missing Skills:
+-------------------------
+  [NO]  api
+  [NO]  prompt engineering
+  [NO]  deep learning
+  [NO]  flask
+  [NO]  streamlit
+  [NO]  object oriented
+  [NO]  version control
+  [NO]  testing
+
+Summary: 18/26 skills matched.
