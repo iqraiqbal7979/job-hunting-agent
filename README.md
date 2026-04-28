@@ -125,7 +125,7 @@ Sample input files are provided in the `samples/` folder to help you understand 
 
 ## Author
 
-Student Name: [Your Name]  
-Roll Number: [Your Roll Number]  
-Section: [Your Section]  
+Student Name: iqra iqbal  
+Roll Number: 22f-3087  
+Section: A
 Course: Agentic AI Lab  
